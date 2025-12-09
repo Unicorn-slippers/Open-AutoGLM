@@ -71,14 +71,14 @@ Python 3.10 or above is recommended.
 Download the [installation package](https://github.com/senzhk/ADBKeyBoard/blob/master/ADBKeyboard.apk) and install it on
 the corresponding Android device.
 Note: After installation, you need to enable `ADB Keyboard` in `Settings > Input Method` or `Settings > Keyboard List`
-for it to work.
+for it to work.(or use command `adb shell ime enable com.android.adbkeyboard/.AdbIME`[How-to-use](https://github.com/senzhk/ADBKeyBoard/blob/master/README.md#how-to-use))
 
 ## Deployment Preparation
 
 ### 1. Install Dependencies
 
 ```bash
-pip install -r requirements.txt 
+pip install -r requirements.txt
 pip install -e .
 ```
 
@@ -355,7 +355,7 @@ The Agent can perform the following actions:
 
 | Action       | Description                             |
 |--------------|-----------------------------------------|
-| `Launch`     | Launch an app                           |  
+| `Launch`     | Launch an app                           |
 | `Tap`        | Tap at specified coordinates            |
 | `Type`       | Input text                              |
 | `Swipe`      | Swipe the screen                        |
