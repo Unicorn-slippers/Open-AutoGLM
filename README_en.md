@@ -71,7 +71,7 @@ Python 3.10 or above is recommended.
 Download the [installation package](https://github.com/senzhk/ADBKeyBoard/blob/master/ADBKeyboard.apk) and install it on
 the corresponding Android device.
 Note: After installation, you need to enable `ADB Keyboard` in `Settings > Input Method` or `Settings > Keyboard List`
-for it to work.(or use command `adb shell ime enable com.android.adbkeyboard/.AdbIME`[How-to-use](adb shell ime enable com.android.adbkeyboard/.AdbIME))
+for it to work.(or use command `adb shell ime enable com.android.adbkeyboard/.AdbIME`[How-to-use](https://github.com/senzhk/ADBKeyBoard/blob/master/README.md#how-to-use))
 
 ## Deployment Preparation
 
